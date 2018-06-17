@@ -1,0 +1,1 @@
+Willkommen in der kleinen Wiki des Assistant Discord Bots. In dieser kleinen Wiki wollen wir dir die Commands etwas näher bringen. Solltest du etwas nicht verstehen kannst du gerne zu uns auf unseren Discord kommen und nachfragen: [https://discord.gg/VqYBw4H](https://discord.gg/VqYBw4H)
